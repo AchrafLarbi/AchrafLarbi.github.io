@@ -8,7 +8,7 @@ I'm a Computer Science engineer specializing in **AI & Data Science**, completin
 
 ## 🔬 Computer Vision Projects
 
-### [CLIP Zero-Shot Object Detection](https://github.com/AchrafLarbi/clip-zero-shot-detection)
+### [CLIP Zero-Shot Object Detection](https://github.com/AchrafLarbi/Clip-Object-Detection-FewShot)
 Open-vocabulary object detection system that recognizes objects **without supervised training** by combining OpenAI CLIP with region proposal networks.
 
 - Combined CLIP with Faster R-CNN for zero-shot detection
@@ -18,7 +18,7 @@ Open-vocabulary object detection system that recognizes objects **without superv
 
 ---
 
-### [Smart City Management System](https://github.com/AchrafLarbi/smart-city-management)
+### [Smart City Management System](https://github.com/AchrafLarbi/Project_2sc)
 Intelligent traffic management platform combining **computer vision** and **reinforcement learning** for real-time vehicle tracking and autonomous decision-making.
 
 - YOLO-based real-time vehicle detection and tracking
@@ -29,7 +29,7 @@ Intelligent traffic management platform combining **computer vision** and **rein
 
 ---
 
-### [Real-Life Violence Detection (ViViT)](https://github.com/AchrafLarbi/vivit-violence-detection)
+### [Real-Life Violence Detection (ViViT)](https://github.com/AchrafLarbi/Violence-Detection-System)
 Video classification system for real-time detection of violent acts using a **Video Vision Transformer**.
 
 - Implemented ViViT architecture with tubelet embeddings and multi-head self-attention
